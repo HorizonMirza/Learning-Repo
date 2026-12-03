@@ -1,0 +1,11 @@
+/*Padding= Area transparan di dalam kotak (padding-top, padding-bottom, padding-right, padding-left, padding)*/
+/*margin dan padding ada shortcut= (atas kanan bawah kiri)*/
+
+div{
+	width: 250px;
+	height: 250px;
+	background-color: coral;
+	margin: 20px auto; 
+	padding: 50px;
+}
+

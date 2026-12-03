@@ -1,0 +1,42 @@
+/*Position= Static, Relative, Absolute, fixed (top, left, bottom, right)*/
+/*Absolute= Naik 1 dimensi, ruang yang ditempati elemen tersebut dianggap tidak ada (top, left, bottom, right)*/
+/*Absolute= Absolute akan bergerak relatif terhadap elemen parentnya, selama parentnya memiliki posisi non static*/
+/*Fixed= Jika scrol halaman elemen tersebut akan terkunci di posisi*/
+/*Fixed= Biasa digunakan untuk top bar, ketika kita menggerakan elemen tersebut dia akan selalu bergerak  relatif terhardap windows browser*/
+
+body{
+	height: 2000px;
+}
+
+div{
+	width: 100px;
+	height: 100px;
+	margin: auto;
+}
+
+.container{
+	width: 300px;
+	height: 350px;
+	border: 5px solid green;
+	position: relative;
+}
+
+
+
+.satu{
+	background-color: lightgreen;
+}
+
+.dua{
+	background-color: violet;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+}
+
+.tiga{
+	background-color: gold;
+	position: fixed;
+	top: 0px;
+	right: 0px;
+}

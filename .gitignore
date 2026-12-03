@@ -1,0 +1,3 @@
+# Large installer binaries (exceed GitHub 100 MB limit)
+*.exe
+*.msi

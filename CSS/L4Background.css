@@ -1,0 +1,11 @@
+/*Background-color: Mengatur warna pada background*/
+/*Background-image: Mengatur gambar yang digunakan pada backgorund*/
+/*Background-repeat: Mengatur jenis perulangan gambar pada background (repeat, repeat-x, repeat-y, no-repeat*/
+/*Background-position: Mengatur posisi gambar pada background (Y=top/center/bottom + X=left/center/right)*/
+
+body{
+	background-color: lightblue;
+	background-image: url(gambar/background.png);
+	background-repeat: no-repeat;
+	background-position: center center ;
+}

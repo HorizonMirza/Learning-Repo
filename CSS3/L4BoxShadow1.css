@@ -1,0 +1,31 @@
+/*box-shadow= (<x-offset> <y-offset> <blur> <color>)*/
+/*(<x-offset> <y-offset> <blur> <spread> <color>)*/
+/*( inset <x-offset> <y-offset> <blur> <spread> <color>)*/
+
+/*blur= mengatur blur*/
+/*spread= mengatur size dari bayangan*/
+/*inset=bayangan pindah ke dalam kotak*/
+
+.biasa{
+	width: 200px;
+	height: 200px;
+	background-color: lightseagreen;
+	margin: 20px auto;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 75%);
+}
+
+.spread{
+	width: 200px;
+	height: 200px;
+	background-color: lightseagreen;
+	margin: 20px auto;
+	box-shadow: 30px 30px 5px 10px rgba(0, 0, 0, 75%);
+}
+
+.inset{
+	width: 200px;
+	height: 200px;
+	background-color: lightseagreen;
+	margin: 50px auto;
+	box-shadow: inset 0 0 10px rgba(0, 0, 0, 75%);
+}

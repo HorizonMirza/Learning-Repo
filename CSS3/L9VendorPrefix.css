@@ -1,0 +1,17 @@
+/* -webkit- (chrome,safari,opera versi terbaru) */
+/* -moz- (firefox) */
+/* -ms- (internet eksplorer) */
+/* -o- (opera versi terdahulu) */
+
+
+
+body{
+	text-align: center	;
+}
+
+img{
+	-webkit- filter: grayscale(100%);
+	filter: grayscale(100%);
+	width: 200px;
+	height: 200px;
+}

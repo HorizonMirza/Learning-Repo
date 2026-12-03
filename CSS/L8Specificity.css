@@ -1,0 +1,15 @@
+/*(INLINE 1000)*/
+/*(ID = 100*/
+/*(CLASS = 10*/
+/*ELEMENT = 1*/
+/*SPECIFICITY CALCULATOR*/
+
+
+
+ul#sarapan li{
+	color: green;
+}
+
+ul#sarapan li.favorit{
+	color: Blue;
+}

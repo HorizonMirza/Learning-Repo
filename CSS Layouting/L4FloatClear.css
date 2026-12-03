@@ -1,0 +1,79 @@
+/*Clear= left, right, both*/
+
+/*Text Wrapping*/
+.container2{
+	width: 600px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+img{
+	width: 200px;
+	height: 200px;
+	float: left;
+	margin: 10px;
+}
+
+.clear{
+	clear: left;
+}
+
+
+/*Image Gallery*/
+.container3{
+	width: 600px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kotak{
+	width: 60px;
+	height: 60px;
+	background-color: salmon;
+	color: white;
+	text-align: center;
+	line-height: 60px;
+	font-size: 30px;
+	margin: 2px;
+	float: left	;
+}
+
+.clear{
+	clear: left;
+}
+
+
+/*Multi Collumn Layout*/
+.container4{
+	width: 800px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kiri{
+	width: 150px;
+	height: 500px;
+	background-color: salmon;
+	float: left;
+}
+
+.tengah{
+	width: 500px;
+	height: 500px;
+	background-color: lightskyblue;
+	float: left;
+}
+
+.kanan{
+	width: 150px;
+	height: 500px;
+	background-color: limegreen;
+	float: right;
+}
+
+.clear{
+	clear:both;
+}

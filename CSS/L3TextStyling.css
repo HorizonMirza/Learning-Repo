@@ -1,0 +1,22 @@
+/*Color: Memberi warna pada tulisan (nama warna, hexadecimal, rgb)  */
+/*Text-align: Mengatur format text (left, right, center, justify)  */
+/*Text-indient: Memberi indentasi pada text (px, %)  */
+/*Text-decoration: Mengatur dekorasi pada text (none, underline, overline, line through)  */
+/*Text-transform: Mengubah jenis huruf menjadi huruf besar, kecil, kapital (none,lowercase,uppercase, capitalize) */
+/*Letter-spacing: Mengatur spasi antar huruf (normal, px) */
+/*Word-spacinng: Mengatuf spasi antar kata (normal, px) */
+
+h1{
+  color: gold;
+  Text-transform:uppercase;
+  word-spacing:10px;
+}
+h2{color: #6f32a8;}
+h3{color: rgb(115,80,212)}
+
+p{
+  text-align:left;
+  text-indent:100px;
+  text-decoration: underline;
+  letter-spacing:10px;
+}

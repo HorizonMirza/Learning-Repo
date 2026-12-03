@@ -1,0 +1,33 @@
+/* CARA 1 Search google= "http://www.fonts.google.com*/
+/*CARA 2 @font-face= "fontsquirell.com"*/
+/*CARA 3 (EFEKTIF) @font-face= "fontsquirell.com"	*/
+
+h1{
+	font-size: 100px;
+	text-align:center;
+	font-family: 'Indie Flower', cursive;
+}
+
+h2{
+	font-size: 100px;
+	text-align: center;
+	font-family: "nama" , arial;
+}
+
+@font-face{
+	font-family: 'nama';
+	src: url(gambar/AlexBrush-Regular.ttf) format('truetype');
+}
+
+h3{
+	font-size: 100px;
+	text-align: center;
+	font-family: "open_sansregular" , arial;
+}
+
+@font-face {
+    font-family: 'open_sansregular';
+    src: url('OpenSans-Regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}

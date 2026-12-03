@@ -1,0 +1,46 @@
+/*DIMENSI*/
+/*Width & Height= (px, %, mm, cm, in, pt, pc*/
+/*OVERFLOW*/
+/*Visible= Program seperti biasanya auto, hidden, scroll*/
+/*Auto= bisa di scroll*/
+/*hidden= tulisannya tidak full, mengikuti ukuran width dan height nya*/
+/*Scroll= sama seperti auto tetapi jika textnya sedikit masih ada tanda scroll*/
+
+.satu{
+	width: 150px;
+	height: 150px;
+	background-color:lightgreen;
+}
+
+.dua{
+	width: 100%;
+	background-color: lightblue;
+}
+
+.visible{
+	width: 150px;
+	height: 150px;
+	background-color: lightblue;
+	overflow: visible;
+}
+
+.auto{
+	width: 150px;
+	height: 150px;
+	background-color: lightblue;
+	overflow: auto;
+}
+
+.hidden{
+	width: 150px;
+	height: 150px;
+	background-color: lightblue;
+	overflow: hidden;
+}
+
+.scroll{
+	width: 150px;
+	height: 150px;
+	background-color: lightblue;
+	overflow: scroll;
+}

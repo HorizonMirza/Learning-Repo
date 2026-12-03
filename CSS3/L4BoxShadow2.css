@@ -1,0 +1,23 @@
+/*Multiple Box Shadow*/
+.satu{
+	width: 200px;
+	height: 200px;
+	background-color: lightseagreen;
+	margin: 50px auto;
+	box-shadow: 5px 5px 5px rgba(255, 0, 0, 50%),
+	-5px -5px 5px rgba(0,0,255,50%);
+}
+
+.dua{
+	width: 200px;
+	height: 200px;
+	background-color: lightseagreen;
+	margin: 50px auto;
+	box-shadow: 0 0 0 5px red,
+		0 0 0 10px green,
+		0 0 0 15px yellow,
+		0 0 0 20px blue;
+	border-radius: 50%;
+
+
+}

@@ -1,0 +1,26 @@
+/*Position= Static, Relative, Absolute, fixed (top, left, bottom, right)*/
+/*Static= posisi kode standar*/
+/*Relative= naik 1 dimensi, ruang yang ditempati elemen tersebut dianggap ada*/
+
+
+div{
+	width: 200px;
+	height: 200px;
+}
+
+.satu{
+	background-color: lightgreen;
+	position: static;
+}
+
+.dua{
+	background-color: violet;
+	position: relative;
+	top: 30px;
+	left: 30px;
+
+}
+
+.tiga{
+	background-color: gold;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Light Box CSS</title>
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="Lightbox.css">
+</head>
+
+<body>
+	<h1>Budi Luhur Boys</h1>
+
+	<div class="container">
+		<ul class="gallery">
+			<li>
+				<a href="#gambarmirza">
+					<img src="gallery/img/mirza.png" alt="Mirza" width="150" height="150">
+					<span>Mirza</span>
+				</a>
+
+				<div class="overlay" id="gambarmirza">
+					<a href="#" class="close">x close</a>
+					<a href="#gambarandiro" class="prev">prev</a>
+					<img src="gallery/img/mirzafull.png" width="auto" height="auto" alt="Mirza">
+					<a href="#gambaransel" class="next">next</a>
+				</div>
+			</li>
+
+			<li>
+				<a href="#gambaransel">
+					<img src="gallery/img/ansel.png" alt="Ansel" width="150" height="150">
+					<span>Ansel</span>
+				</a>
+
+				<div class="overlay" id="gambaransel">
+					<a href="#" class="close">x close</a>
+					<a href="#gambarmirza" class="prev">prev</a>
+					<img src="gallery/img/anselfull.png" width="auto" height="auto" alt="Ansel">
+					<a href="#gambarrezi" class="next">next</a>
+				</div>
+			</li>
+
+			<li>
+				<a href="#gambarrezi">
+					<img src="gallery/img/rezi.png" alt="Rezi" width="150" height="150">
+					<span>Rezi</span>
+				</a>
+
+				<div class="overlay" id="gambarrezi">
+					<a href="#" class="close">x close</a>
+					<a href="#gambaransel" class="prev">prev</a>
+					<img src="gallery/img/rezifull.png" width="auto" height="auto" alt="Rezi">
+					<a href="#gambarandiro" class="next">next</a>
+				</div>
+			</li>
+
+			<li>
+				<a href="#gambarandiro">
+					<img src="gallery/img/andiro.png" alt="Andiro" width="150" height="150">
+					<span>Andiro</span>
+				</a>
+				<div class="overlay" id="gambarandiro">
+					<a href="#" class="close">x close</a>
+					<a href="#gambarrezi" class="prev">prev</a>
+					<img src="gallery/img/andirofull.png" width="auto" height="auto" alt="Andiro">
+					<a href="#gambarmirza" class="next">next</a>
+				</div>
+			</li>
+
+			<div class="clear"></div>
+		</ul>
+	</div>
+
+</body>
+
+</html>

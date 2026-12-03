@@ -1,0 +1,93 @@
+/*Float= (none, left, right)*/
+/*text wrapping= membuat text mengelilingi gambar*/
+/*image gallery= membuat serangkaian gambar menjadi galeri*/
+/*multi collumn layout= membuat halaman memiliki beberapa kolom*/
+
+.container1{
+	width: 600px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.satu,.dua,.tiga{
+	width: 100px;
+	height: 100px;
+}
+
+.satu{
+	background-color: salmon;
+}
+
+.dua{
+	background-color: greenyellow;
+	float: right;
+}
+
+.tiga{
+	background-color: lightskyblue;
+}
+
+/*Text Wrapping*/
+.container2{
+	width: 600px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+img{
+	width: 200px;
+	height: 200px;
+	float: right;
+	margin: 10px;
+}
+
+/*Image Gallery*/
+.container3{
+	width: 600px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kotak{
+	width: 60px;
+	height: 60px;
+	background-color: salmon;
+	color: white;
+	text-align: center;
+	line-height: 60px;
+	margin: 2px;
+	float: left	;
+
+}
+
+/*Multi Collumn Layout*/
+.container4{
+	width: 800px;
+	border: 1px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kiri{
+	width: 150px;
+	height: 500px;
+	background-color: salmon;
+	float: left;
+}
+
+.tengah{
+	width: 500px;
+	height: 500px;
+	background-color: lightskyblue;
+	float: left;
+}
+
+.kanan{
+	width: 150px;
+	height: 500px;
+	background-color: limegreen;
+	float: left;
+}

@@ -1,0 +1,19 @@
+h1{
+/*
+font-family: Mengatur jenis font yang digunakan (sans serif ada buntut, serif tidak ada buntut)
+font-size: Mengukur ukuran font (px, %, em)
+font-weight: Mengatur ketebalan font (lighter, normal, 100-900, bold, border)
+font-variant: Mengubah font menjadi small caps/huruf besar (normal, small-caps)
+font-style:  Mengubah font menjadi bercetak miring (normal, italic, oblique)
+line-height: Mengatur spasi dengan baik (normal, px, em)
+	*/
+	font-family: airal, verdana, sans-serif;
+	font-size: 75px;
+	font-weight: normal;
+	font-variant: normal;
+	font-style: oblique;
+}
+p{
+	font-family: georgia,serif;
+	line-height: 30px;
+}

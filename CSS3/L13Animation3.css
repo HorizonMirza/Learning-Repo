@@ -1,0 +1,25 @@
+/*fill-mode: akhir dari transisi (none) (forwards) (backwards) (both)*/
+/*play-state (running) (paused)*/
+
+.kotak{
+	width: 200px;
+	height: 200px;
+	background-color: salmon;
+	animation: animasikotak 2s ease 3 alternate forwards running;
+}
+
+@keyframes animasikotak{
+	0%{
+		width: 200px;
+	}
+
+	50%{
+		width: 500px;
+		height: 200px;
+	}
+
+	100%{
+		width: 500px;
+		height: 500px;
+	}
+}

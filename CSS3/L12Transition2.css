@@ -1,0 +1,35 @@
+/*transition: [property] <durasi> [fungsi] [delay]*/
+
+body{
+	margin: 0;
+	padding: 0;
+}
+
+.container{
+	width: 900px;
+	margin: 10px auto;
+	border: 5px solid black;
+}
+
+.kotak{
+	width: 90px;
+	height: 90px;
+	background-color: salmon;
+	text-align: center;
+	line-height: 100px;
+	margin: 10px 0;
+}
+
+.ease{transition:all 2s ease}
+.easein{transition:all 2s ease-in}
+.easeout{transition:all 2s ease-out}
+.easeinout{transition:all 2s ease-in-out}
+.linear{transition:all 2s linear}
+.cubicbezier{transition:all 2s cubic-bezier(0.1,-0.36, 1, 1.43)}
+
+.container:hover .kotak{
+	transform: rotate(720deg);
+	margin-left: 800px;
+	background-color: royalblue;
+
+}

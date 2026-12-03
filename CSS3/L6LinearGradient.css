@@ -1,0 +1,64 @@
+/*background: linear-gradient(warna awal, warna akhir);*/
+/*sudut= <derajat>deg*/
+/*arah= (to bottom, top, left, right)*/
+/*arah= (to left top, to left bottom)*/
+/*arah= (to right top, to right bottom)*/
+/*color stop= (mengatur dominan warna)*/
+
+
+
+.satu{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(red,green);
+}
+
+.dua{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(red,yellow,green);
+}
+
+.tiga{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(90deg,red,yellow,green);
+}
+
+.empat{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(-90deg,red,yellow,green);
+}
+
+.lima{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(45deg,red,yellow,green);
+}
+
+.enam{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(to left,red,yellow,green);
+}
+
+.tujuh{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(to right bottom,red,yellow,green);
+}
+
+.delapan{
+	width: 600px;
+	height: 150px;
+	margin: 20px auto;
+	background: linear-gradient(to right,red 63%,green 80%);
+}

@@ -1,0 +1,8 @@
+/*inherit= ketika link tidak mengikuti perintah, perlu menambahkan inherit agar child mengikuti parent*/
+
+body{
+	color: lightpink;
+}
+
+a{
+	color:inherit ;

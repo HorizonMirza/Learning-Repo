@@ -1,0 +1,25 @@
+/*transition: [property] <durasi> [fungsi] [delay]*/
+
+body{
+	margin: 0;
+	padding: 0;
+}
+
+.container{
+	width: 900px;
+	margin: 40px auto;
+	border: 5px solid black;
+}
+
+.kotak{
+	width: 100px;
+	height: 100px;
+	background-color: salmon;
+	transition: margin-left 3s, transform 3s 2s, background-color 500ms 3s;
+}
+
+.container:hover .kotak{
+	transform: rotate(720deg);
+	margin-left: 800px;
+	background-color: royalblue;
+}

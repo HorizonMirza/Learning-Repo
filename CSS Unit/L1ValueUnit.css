@@ -1,0 +1,46 @@
+/*
+CSS Value and Unit
+-integer (bilangan bulat)
+-number (bilangan pecahan)
+-percentage (persen)
+-dimension (angka yang memiliki satuan dibelakangnya)
+    -length (absolute, relative)
+            -absolute (px, pt, pc, cm, mm, in)
+            relative (%, em, rem, ch, vh, vw, vmin, vmax)
+    -angle (deg, rad, grad, turn)
+    -time (s, ms) 
+    -resolution (dpi, dpcm, dppx)
+*/
+
+.box{
+    font-size: 30px;
+}
+
+.box h1{
+    font-size: 1em;
+}
+
+.box p{
+    font-size: 2em;
+}
+
+.box2{
+    width: 60ch;
+}
+
+.box3{
+    background-color: lightblue;
+    height: 100vh;
+}
+
+.box4{
+    background-color: blue;
+    height: 100vmin;
+    width: 100vmin;
+}
+
+.box4{
+    background-color: blue;
+    height: 100vmax;
+    width: 100vmax;
+}

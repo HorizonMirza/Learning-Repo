@@ -1,0 +1,44 @@
+/*:link: style defult pada sebuah link (a yang memiliki href*/
+/*:hover: style ketika kursor mouse berada diatas sebuah link*/
+/*:active: style ketika sebuah link di klik*/
+/*:visited: style ketika sebuah link sudah pernah dikunjungi sebelumnya*/
+/*:first-child: memilih elemen pertama dari sebuah parent*/
+/*:last-child: memilih elemen terakhir dari sebuah parent*/
+/*:nth-child: memilih elemen ke-n dari sebuah parent {(1)(2(2n)(2n+1)(even=ganjil)(odd=-genap*/
+/*:first-of-type: memilih elemen pertama dari sebuah jenis tag*/
+/*:last-of-type: memilih elemen terakhir dari sebuah jenis tag*/
+
+
+.hello:link {color: red}
+
+.hello:hover {
+	font-family: arial;
+	font-size: 20px;
+	color: green;
+}
+
+.hello:active{
+	font-style: italic
+}
+
+.hello:visited{
+	color: blue;
+}
+
+li:nth-child(3n+1) a {
+	color: orange;
+}
+
+li:nth-child(odd) a:hover {
+	color: red;
+}
+
+p:first-of-type{
+	color: blue;
+}
+
+p:last-of-type{
+	color:red;
+}
+
+even odd

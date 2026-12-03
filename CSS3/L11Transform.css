@@ -1,0 +1,36 @@
+/*
+scale(angka), scaleX(angka), scaleY(angka) (perbesar perkecil)
+rotate(deg), rotateX(deg), rotateY(deg) (memutar)
+skew(deg), skewX(deg), skewY(deg) (miring)
+translate(px), translateX(px), translateY(px) (mengubah posisi)
+*/
+
+
+div{
+	width: 150px;
+	height: 150px;
+	background-color: lightblue;
+	margin-left: 70px;
+	transition: 1s;
+	display: inline-block;
+}
+
+.scale:hover{
+	transform: scale(1.5, 0.5);
+}
+
+.rotate:hover{
+	transform: rotate(180deg);
+}
+
+.skew:hover{
+	transform: skew(30deg);
+}
+
+.translate:hover{
+	transform: translate(50px);
+}
+
+.campuran:hover{
+	transform: scale(2) rotate(180deg);
+}

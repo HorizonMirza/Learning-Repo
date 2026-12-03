@@ -1,0 +1,67 @@
+/*Border Radius= top,bottom,right,left*/
+
+.satu,.dua,.tiga{
+	width: 100px;
+	height: 100px;
+	text-align: center;
+	line-height: 100px;
+	margin: 10px;
+}
+
+.satu{
+	border-radius: 50%;
+	background-image: url(gambar/wajah.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.dua{
+	background-color: salmon;
+	border-top-right-radius: 20px;
+	border-bottom-left-radius: 20px;
+}
+	
+.tiga{
+	background-color: salmon;
+	border-radius: 50% 0 50% 0;
+}
+
+
+
+
+.kotak {
+		width: 100px;
+		height: 100px;
+		margin: 10px;
+		display: inline-block;
+}
+
+.kotak1 {
+		border: 8px solid darkred;
+		border-radius: 10px;
+}
+
+.kotak2 {
+		border: 10px solid red;
+		border-radius: 50% 0 50% 0;
+}
+
+.kotak3 {
+		border: 10px solid green;
+		border-radius: 50%;
+}
+
+.kotak4 {
+		border: 10px solid blue;
+		border-radius: 100px 100px 0 0;
+}
+
+.kotak5 {
+		border: 10px solid blue;
+		border-radius: 0 0 100px 100px;
+}
+
+.kotak6 {
+		border: 10px solid orange;
+		border-radius: 20px 100px 100px 20px;
+}

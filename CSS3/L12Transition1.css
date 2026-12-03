@@ -1,0 +1,46 @@
+/*transition: [property] <durasi> [fungsi] [delay]*/
+
+body{
+	margin: 0;
+	padding: 0;
+}
+
+.container1{
+	width: 900px;
+	margin: 40px auto;
+	border: 5px solid black;
+}
+
+.kotak1{
+	width: 100px;
+	height: 100px;
+	background-color: salmon;
+	transition: 1s;
+}
+
+.container1:hover .kotak1{
+	transform: rotate(180deg);
+	margin-left: 800px;
+	background-color: royalblue;
+}
+
+
+
+.container2{
+	width: 900px;
+	margin: 40px auto;
+	border: 5px solid black;
+}
+
+.kotak2{
+	width: 100px;
+	height: 100px;
+	background-color: salmon;
+	transition: margin-left 1s;
+}
+
+.container2:hover .kotak2{
+	transform: rotate(45deg);
+	margin-left: 800px;
+	background-color: royalblue;
+}

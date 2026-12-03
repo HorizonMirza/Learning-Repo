@@ -1,0 +1,46 @@
+html, body {
+    margin: 0;
+    padding: 0; 
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ddd;
+    line-height: 1.65;
+    padding-bottom: 1000px;
+    
+}
+
+.container{
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.layanan{
+    padding: 20px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.layanan.satu {
+    background-color: blue;
+}
+
+.layanan.dua {
+    background-color: green;
+}
+
+.layanan.tiga {
+    background-color: red;
+}
+
+@media(min-width: 600px) {
+    .container{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .layanan{
+        width: 30%;
+    }
+}

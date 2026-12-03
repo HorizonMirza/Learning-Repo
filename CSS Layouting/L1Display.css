@@ -1,0 +1,32 @@
+/*<div> = mengelompokan*/
+/*<span> = mengelompokan dalam jumlah kecil*/
+/*Display = inline (b, strong, i, em, a, span, sub, sup, button, input, label, select, textarea) (TEXT OTOMATIS KESAMPING)*/
+/*Display = inline-block (sama seperti inline tapi bisa diatur sampai berapa kesampingnya) (TEXT OTOMATIS KE SAMPING) = */
+/*Display = block (h1-h6, p, ol, ul, li, form, hr, div) (TEXT OTOMATIS KE BAWAH)*/
+/*Display = none (menghapus kode)*/
+/* Display = flexbox */
+
+.navigasi2 li {
+	display: inline;
+}
+
+.navigasi a {
+	background-color: pink;
+	width: 100px;
+	height: 100px;
+	display: inline-block;
+}
+
+.main {
+	width: 500px;
+	background-color: lightblue;
+}
+
+.main h2 {
+	background-color: lightgreen;
+}
+
+img {
+	width: 200px;
+	height: 200px;
+}

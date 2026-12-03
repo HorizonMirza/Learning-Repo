@@ -1,0 +1,19 @@
+/*koma untuk memilih lebih dari satu yang sama*/
+/*spasi untuk memilih secara spesifik*/
+/*titik pada css dan diberi class"" di html untuk memilih secara spesifik*/
+
+body{font-family: arial;}
+
+h1,h2{color: green;}
+
+ul li a{color: orange;}
+
+ol li a{color: purple}
+
+#p1{color: orange}
+
+.p2{color: purple}
+
+.cetak-tebal{font-weight: bold;}
+
+p.cetak-tebal{font-size: 10px}

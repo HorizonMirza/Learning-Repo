@@ -1,0 +1,35 @@
+/* 
+vh = relatif terhadap tinggi dari viewport
+vw = relatif terhadap lebar dari viewport
+vmin = relatif terhadap dimensi terkecil sebuah viewport
+vmax = relatif terhadap dimensi terbesar sebuah viewport
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'times new roman', times, serif;
+    line-height: 1.8em;
+}
+
+header{
+    background-color: #ccc;
+    background-image: url(foto1.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+
+}
+
+h1{
+    font-size: 4vmax;
+    line-height: 1.2em;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    margin: auto;
+}

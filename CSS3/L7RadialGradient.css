@@ -1,0 +1,52 @@
+/*background:radial-gradient(warna awal, warna akhir);*/
+/*tipe= (ellipse, circle)*/
+/*jangkauan= jarak dari pusat gradient ke sisi terluarnya*/
+/*Jangkauan= (closest-corner, closest-side)*/
+/*Jangkauan= (Farthest-corner, Farthest-side)*/
+/*Posisi= Memindahkan pusat gradient*/
+/*Posisi-y = top, center, bottom, px*/
+/*Posisi-x = left, center, right, px*/
+
+/*background:radial-gradient( <tipe> <jangkauan> at <posisi-y> <posisi-x> <warna awal> <warna akhir>);*/
+
+.satu{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(red 10%,green 20%,blue 80%);
+}
+
+.dua{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(ellipse,red,blue);
+}
+
+.tiga{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(circle,red,blue);
+}
+
+.empat{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(circle closest-side,red,blue);
+}
+
+.lima{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(circle farthest-corner,red,blue);
+}
+
+.enam{
+	width: 600px;
+	height: 300px;
+	margin: 20px auto;
+	background: radial-gradient(circle farthest-side at top left,red,blue);
+}
